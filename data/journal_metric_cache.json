@@ -1,6 +1,6 @@
 {
   "|": {
-    "time": 1794196602.0072231,
+    "time": 1794802070.4368436,
     "value": {}
   },
   "frontiers in cell and developmental biology|": {
@@ -24,7 +24,7 @@
     "value": {}
   },
   "retina|": {
-    "time": 1794196620.4925563,
+    "time": 1794802082.979042,
     "value": {}
   },
   "frontiers in aging neuroscience|": {
@@ -64,7 +64,7 @@
     "value": {}
   },
   "research square|": {
-    "time": 1794196615.660248,
+    "time": 1794802087.8442833,
     "value": {}
   },
   "scientific reports|": {
@@ -82,5 +82,25 @@
       "metric_search_query": "\"Scientific Reports\"影响因子",
       "metric_evidence": "Scientific Reports _ 影响因子 (IF)_中科院分区_SCI期刊投稿 ... | 3 天之前 · Scientific Reports has a 2-year impact factor : 4.380 (2021), and is the 6th most-cited journal in the world, with more than …"
     }
+  },
+  "zenodo (cern european organization for nuclear research)|": {
+    "time": 1794802051.2971432,
+    "value": {}
+  },
+  "frontiers in microbiology|": {
+    "time": 1794802056.6841328,
+    "value": {}
+  },
+  "frontiers in endocrinology|": {
+    "time": 1794802061.459799,
+    "value": {}
+  },
+  "biomolecules|": {
+    "time": 1794802066.1311915,
+    "value": {}
+  },
+  "scandinavian cardiovascular journal|": {
+    "time": 1794802077.5975363,
+    "value": {}
   }
 }
