@@ -1,6 +1,6 @@
 {
   "|": {
-    "time": 1796016714.0696685,
+    "time": 1796621648.5967638,
     "value": {}
   },
   "frontiers in cell and developmental biology|": {
@@ -24,7 +24,7 @@
     "value": {}
   },
   "retina|": {
-    "time": 1794802082.979042,
+    "time": 1796621693.8426976,
     "value": {}
   },
   "frontiers in aging neuroscience|": {
@@ -84,7 +84,7 @@
     }
   },
   "zenodo (cern european organization for nuclear research)|": {
-    "time": 1794802051.2971432,
+    "time": 1796621688.8092687,
     "value": {}
   },
   "frontiers in microbiology|": {
@@ -92,7 +92,7 @@
     "value": {}
   },
   "frontiers in endocrinology|": {
-    "time": 1795410108.3979356,
+    "time": 1796621643.4638305,
     "value": {}
   },
   "biomolecules|": {
@@ -153,6 +153,50 @@
   },
   "biology|": {
     "time": 1796016709.758883,
+    "value": {}
+  },
+  "european journal of histochemistry|": {
+    "time": 1796621652.9277837,
+    "value": {}
+  },
+  "journal africain des cas cliniques et revues|": {
+    "time": 1796621657.7907164,
+    "value": {}
+  },
+  "world journal of biological chemistry|": {
+    "time": 1796621662.2240114,
+    "value": {}
+  },
+  "cell death discovery|": {
+    "time": 1796621666.8610735,
+    "value": {}
+  },
+  "pharmaceuticals|": {
+    "time": 1796621671.3040843,
+    "value": {}
+  },
+  "frontiers in immunology|": {
+    "time": 1796621674.5865533,
+    "value": {
+      "journal": "Frontiers in Immunology",
+      "issn": "",
+      "jif": null,
+      "jif_year": null,
+      "jcr_release": 2026,
+      "jcr_quartile": "Q1",
+      "jcr_category_rank": "",
+      "metric_source": "Bing web search (third-party evidence; not independently verified as Clarivate JCR)",
+      "metric_url": "https://www.fabiao.com.cn/sci/16643224/",
+      "metric_search_query": "\"Frontiers in Immunology\"影响因子",
+      "metric_evidence": "Frontiers In Immunology _ JCR分区 Q1_首页 | Frontiers In Immunology杂志是一本国际优秀期刊，是一本开放获取期刊。 该杂志近三年影响因子分别为：2026年7、2025年5.9 …"
+    }
+  },
+  "acupuncture &amp; electro-therapeutics research: international journal of integrated medicine|": {
+    "time": 1796621680.1100926,
+    "value": {}
+  },
+  "quantitative imaging in medicine and surgery|": {
+    "time": 1796621684.3888772,
     "value": {}
   }
 }
