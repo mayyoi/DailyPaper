@@ -1,6 +1,6 @@
 {
   "|": {
-    "time": 1796621648.5967638,
+    "time": 1797249121.0315993,
     "value": {}
   },
   "frontiers in cell and developmental biology|": {
@@ -24,7 +24,7 @@
     "value": {}
   },
   "retina|": {
-    "time": 1796621693.8426976,
+    "time": 1797249127.1051018,
     "value": {}
   },
   "frontiers in aging neuroscience|": {
@@ -120,7 +120,7 @@
     "value": {}
   },
   "diagnostics|": {
-    "time": 1795410117.424667,
+    "time": 1797249143.5492191,
     "value": {}
   },
   "intechopen ebooks|": {
@@ -197,6 +197,30 @@
   },
   "quantitative imaging in medicine and surgery|": {
     "time": 1796621684.3888772,
+    "value": {}
+  },
+  "frontiers in genetics|": {
+    "time": 1797249097.6780152,
+    "value": {}
+  },
+  "frontiers in medicine|": {
+    "time": 1797249103.9157383,
+    "value": {}
+  },
+  "cells|": {
+    "time": 1797249109.6920862,
+    "value": {}
+  },
+  "pharmacology|": {
+    "time": 1797249115.1856883,
+    "value": {}
+  },
+  "current issues in molecular biology|": {
+    "time": 1797249132.73409,
+    "value": {}
+  },
+  "jama ophthalmology|": {
+    "time": 1797249138.105449,
     "value": {}
   }
 }
