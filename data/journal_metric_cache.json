@@ -4,7 +4,7 @@
     "value": {}
   },
   "frontiers in cell and developmental biology|": {
-    "time": 1793591089.1102898,
+    "time": 1797823635.327487,
     "value": {}
   },
   "international journal of molecular sciences|": {
@@ -68,20 +68,8 @@
     "value": {}
   },
   "scientific reports|": {
-    "time": 1794196624.0485718,
-    "value": {
-      "journal": "Scientific Reports",
-      "issn": "",
-      "jif": 4.38,
-      "jif_year": 2025,
-      "jcr_release": null,
-      "jcr_quartile": "",
-      "jcr_category_rank": "",
-      "metric_source": "Bing web search (third-party evidence; not independently verified as Clarivate JCR)",
-      "metric_url": "https://www.iikx.com/sci/comprehensives/18231.html",
-      "metric_search_query": "\"Scientific Reports\"影响因子",
-      "metric_evidence": "Scientific Reports _ 影响因子 (IF)_中科院分区_SCI期刊投稿 ... | 3 天之前 · Scientific Reports has a 2-year impact factor : 4.380 (2021), and is the 6th most-cited journal in the world, with more than …"
-    }
+    "time": 1797823659.3415818,
+    "value": {}
   },
   "zenodo (cern european organization for nuclear research)|": {
     "time": 1796621688.8092687,
@@ -92,7 +80,7 @@
     "value": {}
   },
   "frontiers in endocrinology|": {
-    "time": 1796621643.4638305,
+    "time": 1797823625.300182,
     "value": {}
   },
   "biomolecules|": {
@@ -221,6 +209,30 @@
   },
   "jama ophthalmology|": {
     "time": 1797249138.105449,
+    "value": {}
+  },
+  "ophthalmology research: an international journal|": {
+    "time": 1797823630.455277,
+    "value": {}
+  },
+  "international journal of molecular medicine|": {
+    "time": 1797823640.0732625,
+    "value": {}
+  },
+  "frontiers in cellular and infection microbiology|": {
+    "time": 1797823644.806071,
+    "value": {}
+  },
+  "planta medica|": {
+    "time": 1797823649.7231326,
+    "value": {}
+  },
+  "paaua science journal|": {
+    "time": 1797823654.6151037,
+    "value": {}
+  },
+  "journal of agricultural and food chemistry|": {
+    "time": 1797823664.2902987,
     "value": {}
   }
 }
