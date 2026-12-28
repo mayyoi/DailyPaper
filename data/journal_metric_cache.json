@@ -1,6 +1,6 @@
 {
   "|": {
-    "time": 1797249121.0315993,
+    "time": 1798430899.902215,
     "value": {}
   },
   "frontiers in cell and developmental biology|": {
@@ -16,7 +16,7 @@
     "value": {}
   },
   "frontiers in pharmacology|": {
-    "time": 1793591102.5121942,
+    "time": 1798430909.361821,
     "value": {}
   },
   "diabetes obesity and metabolism|": {
@@ -80,11 +80,11 @@
     "value": {}
   },
   "frontiers in endocrinology|": {
-    "time": 1797823625.300182,
+    "time": 1798430876.344249,
     "value": {}
   },
   "biomolecules|": {
-    "time": 1794802066.1311915,
+    "time": 1798430885.936632,
     "value": {}
   },
   "scandinavian cardiovascular journal|": {
@@ -192,7 +192,7 @@
     "value": {}
   },
   "frontiers in medicine|": {
-    "time": 1797249103.9157383,
+    "time": 1798430890.3465316,
     "value": {}
   },
   "cells|": {
@@ -233,6 +233,26 @@
   },
   "journal of agricultural and food chemistry|": {
     "time": 1797823664.2902987,
+    "value": {}
+  },
+  "avicenna medical journal of sirte|": {
+    "time": 1798430881.4754033,
+    "value": {}
+  },
+  "annals of the college of medicine mosul|": {
+    "time": 1798430895.4961,
+    "value": {}
+  },
+  "metabolites|": {
+    "time": 1798430904.7666852,
+    "value": {}
+  },
+  "international journal of drug delivery technology|": {
+    "time": 1798430913.9566476,
+    "value": {}
+  },
+  "frontiers in oncology|": {
+    "time": 1798430918.172922,
     "value": {}
   }
 }
